@@ -1,0 +1,274 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", Arial, sans-serif;
+}
+
+body {
+    background: #f5f6ff;
+    color: #2c2c2c;
+    line-height: 1.6;
+}
+
+header {
+    width: 100%;
+    padding: 18px 60px;
+    background: #ffffffcc;
+    backdrop-filter: blur(6px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 800;
+    color: #6a0dad;
+    text-decoration: none;
+}
+
+.navigation ul {
+    list-style: none;
+    display: flex;
+    gap: 28px;
+}
+
+.navigation ul li a {
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 500;
+    color: #333;
+    transition: 0.3s;
+}
+
+.navigation ul li a:hover {
+    color: #6a0dad;
+    text-shadow: 0 0 10px #6a0dad50;
+}
+
+
+#main {
+    padding: 180px 60px;
+    animation: fadeIn 1s ease;
+}
+
+#main h2 {
+    font-size: 44px;
+    margin-bottom: 10px;
+    font-weight: bold;
+    color:  #6a0dad;
+}
+
+#main span {
+    color: #6a0dad;
+    font-weight: 800;
+}
+
+#main p {
+    font-size: 20px;
+    max-width: 620px;
+    margin-bottom: 25px;
+    color: #444;
+}
+
+.btn {
+    display: inline-block;
+    background: #6a0dad;
+    color: #fff;
+    padding: 14px 26px;
+    border-radius: 8px;
+    font-size: 17px;
+    text-decoration: none;
+    transition: 0.3s;
+    font-weight: 600;
+}
+
+.btn:hover {
+    background: #520a9d;
+    box-shadow: 0 6px 20px rgba(106, 13, 173, 0.3);
+}
+
+.social-icons {
+    margin-top: 25px;
+}
+
+.social-icons a {
+    font-size: 26px;
+    color: #6a0dad;
+    margin-right: 18px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: #111;
+    transform: scale(1.15);
+}
+
+#Projects {
+    padding: 120px 60px;
+}
+
+#Projects h2 {
+    font-size: 36px;
+    color: #6a0dad;
+    margin-bottom: 40px;
+    text-transform: capitalize;
+    font-weight: 700;
+}
+
+#Projects .content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 35px;
+}
+
+.project-card {
+    background: #fff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+    transition: 0.35s;
+    cursor: pointer;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.18);
+}
+
+.project-image img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.project-info {
+    padding: 18px;
+}
+
+.project-category {
+    font-size: 15px;
+    font-weight: 600;
+    color: #6a0dad;
+    margin-bottom: 6px;
+}
+
+.project-title {
+    font-size: 19px;
+    font-weight: bold;
+    color: #222;
+}
+
+#contact {
+    padding: 100px 60px;
+    background: #fff;
+    margin-top: 80px;
+}
+
+#contact h2 {
+    font-size: 36px;
+    color: #6a0dad;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.contact-box {
+    max-width: 600px;
+    margin-top: 20px;
+}
+
+.contact-box form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.contact-box input,
+.contact-box textarea {
+    padding: 14px;
+    font-size: 16px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.contact-box input:focus,
+.contact-box textarea:focus {
+    border-color: #6a0dad;
+    box-shadow: 0 0 8px rgba(106,13,173,0.3);
+}
+
+.contact-box button {
+    padding: 14px;
+    background: #6a0dad;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: 600;
+}
+
+.contact-box button:hover {
+    background: #520a9d;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 768px) {
+    header {
+        padding: 15px 25px;
+    }
+    #main {
+        padding: 140px 25px;
+    }
+    #Projects, #contact {
+        padding: 80px 25px;
+    }
+    .navigation ul {
+        gap: 15px;
+    }
+}
+
+footer {
+    margin-top: auto;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+}
+
+body {
+    padding-top: 80px;
+}
+.navbar {
+    background-color: #ffffff !important;
+}
+
+.navbar-brand {
+    font-size: 24px;
+}
+
+.nav-link {
+    font-size: 17px;
+    margin-left: 15px;
+}
+
+.nav-link:hover {
+    color: #6a0dad !important;
+}
+
+.text-purple {
+    color: #6a0dad !important;
+}
